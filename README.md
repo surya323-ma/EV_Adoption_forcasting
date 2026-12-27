@@ -69,3 +69,4 @@ EV-Vehicle-Charging-Demand-Prediction/
 💡 Contribution
 
 This project was prepared as part of AICTE Internship Cycle 2 by S4F. Contributions and suggestions are welcome.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/ev_adoption_forcasting?utm_source=readme&utm_medium=badge)
